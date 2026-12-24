@@ -2,13 +2,14 @@
 
 > **Read-only archive of released versions of tallyst/xf-redirect.** Not for installation: use [Packagist](https://packagist.org/packages/tallyst/xf-redirect) or the [upstream repository](https://github.com/zaja/XF-Redirect).
 
-**0** versions archived · Latest: [`v1.0.0`](https://github.com/flarchive/zaja-xf-redirect/tree/archive/v1.0.0) · License: `MIT` · Flarum: `^2.0`
+**2** versions archived · Latest: [`v1.0.0`](https://github.com/flarchive/zaja-xf-redirect/tree/archive/v1.0.0) · License: `MIT` · Flarum: `^2.0`
 
 ## Archived Versions
 
 | Version | Released | Flarum | Source |
 |---|---|---|---|
-| — | — | — | — |
+| `v0.1.0` | 2026-06-18 | `^2.0.0-rc.3` | [Browse](https://github.com/flarchive/zaja-xf-redirect/tree/archive/v0.1.0) |
+| `v1.0.0` | 2026-12-24 | `^2.0` | [Browse](https://github.com/flarchive/zaja-xf-redirect/tree/archive/v1.0.0) |
 
 Catalog entry: [packages/zaja-xf-redirect.json](https://github.com/flarchive/archive-index/blob/main/packages/zaja-xf-redirect.json)
 
